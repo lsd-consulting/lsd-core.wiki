@@ -1,4 +1,4 @@
-# Dashboard
+# Projects
 (Temporary solution until we find a better way)
 
 
