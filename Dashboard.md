@@ -1,6 +1,4 @@
-# Projects
-(Temporary solution until we find a better way)
-
+# LSD Projects
 
 ### lsd-cucumber
 [![CI](https://github.com/lsd-consulting/lsd-cucumber/actions/workflows/ci.yml/badge.svg)](https://github.com/lsd-consulting/lsd-cucumber/actions/workflows/ci.yml)
