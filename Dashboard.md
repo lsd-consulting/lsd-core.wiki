@@ -43,6 +43,7 @@
 [![Nightly Build](https://github.com/lsd-consulting/lsd-distributed-interceptors/actions/workflows/nightly.yml/badge.svg)](https://github.com/lsd-consulting/lsd-distributed-interceptors/actions/workflows/nightly.yml)
 [![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-distributed-interceptors)](https://github.com/lsd-consulting/lsd-distributed-interceptors/releases)
 ![Maven Central](https://img.shields.io/maven-central/v/io.github.lsd-consulting/lsd-distributed-interceptor)
+![Codecov](https://img.shields.io/codecov/c/github/lsd-consulting/lsd-distributed-interceptors)
 
 ***
 
@@ -52,6 +53,7 @@
 [![Nightly Build](https://github.com/lsd-consulting/lsd-distributed-generator/actions/workflows/nightly.yml/badge.svg)](https://github.com/lsd-consulting/lsd-distributed-generator/actions/workflows/nightly.yml)
 [![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-distributed-generator)](https://github.com/lsd-consulting/lsd-distributed-generator/releases)
 ![Maven Central](https://img.shields.io/maven-central/v/io.github.lsd-consulting/lsd-distributed-generator)
+![Codecov](https://img.shields.io/codecov/c/github/lsd-consulting/lsd-distributed-generator)
 
 ***
 
@@ -62,6 +64,7 @@
 [![Nightly Build](https://github.com/lsd-consulting/lsd-distributed-mongodb-access/actions/workflows/nightly.yml/badge.svg)](https://github.com/lsd-consulting/lsd-distributed-mongodb-access/actions/workflows/nightly.yml)
 [![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-distributed-mongodb-access)](https://github.com/lsd-consulting/lsd-distributed-mongodb-access/releases)
 ![Maven Central](https://img.shields.io/maven-central/v/io.github.lsd-consulting/lsd-distributed-mongodb-access)
+![Codecov](https://img.shields.io/codecov/c/github/lsd-consulting/lsd-distributed-mongodb-access)
 
 ***
 
@@ -71,6 +74,7 @@
 [![Nightly Build](https://github.com/lsd-consulting/lsd-distributed-data-access/actions/workflows/nightly.yml/badge.svg)](https://github.com/lsd-consulting/lsd-distributed-data-access/actions/workflows/nightly.yml)
 [![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-distributed-data-access)](https://github.com/lsd-consulting/lsd-distributed-data-access/releases)
 ![Maven Central](https://img.shields.io/maven-central/v/io.github.lsd-consulting/lsd-distributed-data-access)
+![Codecov](https://img.shields.io/codecov/c/github/lsd-consulting/lsd-distributed-data-access)
 
 ***
 
