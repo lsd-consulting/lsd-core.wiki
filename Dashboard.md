@@ -2,7 +2,6 @@
 
 ### lsd-cucumber
 [![CI](https://github.com/lsd-consulting/lsd-cucumber/actions/workflows/ci.yml/badge.svg)](https://github.com/lsd-consulting/lsd-cucumber/actions/workflows/ci.yml)
-[![Publish](https://github.com/lsd-consulting/lsd-cucumber/actions/workflows/publish.yml/badge.svg)](https://github.com/lsd-consulting/lsd-cucumber/actions/workflows/publish.yml)
 [![Nightly Build](https://github.com/lsd-consulting/lsd-cucumber/actions/workflows/nightly.yml/badge.svg)](https://github.com/lsd-consulting/lsd-cucumber/actions/workflows/nightly.yml)
 [![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-cucumber)](https://github.com/lsd-consulting/lsd-cucumber/releases)
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.lsd-consulting/lsd-cucumber.svg?label=Maven%20Central)](https://search.maven.org/search?q=g:%22io.github.lsd-consulting%22%20AND%20a:%22lsd-cucumber%22)
@@ -11,7 +10,6 @@
 
 ### lsd-junit5
 [![Build](https://github.com/lsd-consulting/lsd-junit5/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/lsd-consulting/lsd-junit5/actions/workflows/ci.yml)
-[![Publish](https://github.com/lsd-consulting/lsd-junit5/actions/workflows/publish.yml/badge.svg)](https://github.com/lsd-consulting/lsd-junit5/actions/workflows/publish.yml)
 [![Nightly Build](https://github.com/lsd-consulting/lsd-junit5/actions/workflows/nightly.yml/badge.svg)](https://github.com/lsd-consulting/lsd-junit5/actions/workflows/nightly.yml)
 [![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-junit5)](https://github.com/lsd-consulting/lsd-junit5/releases)
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.lsd-consulting/lsd-junit5.svg?label=Maven%20Central)](https://search.maven.org/search?q=g:%22io.github.lsd-consulting%22%20AND%20a:%22lsd-junit5%22)
@@ -20,7 +18,6 @@
 
 ### lsd-core
 [![CI](https://github.com/lsd-consulting/lsd-core/actions/workflows/ci.yml/badge.svg)](https://github.com/lsd-consulting/lsd-core/actions/workflows/ci.yml)
-[![Publish](https://github.com/lsd-consulting/lsd-core/actions/workflows/publish.yml/badge.svg)](https://github.com/lsd-consulting/lsd-core/actions/workflows/publish.yml)
 [![Nightly Build](https://github.com/lsd-consulting/lsd-core/actions/workflows/nightly.yml/badge.svg)](https://github.com/lsd-consulting/lsd-core/actions/workflows/nightly.yml)
 [![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-core)](https://github.com/lsd-consulting/lsd-core/releases)
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.lsd-consulting/lsd-core.svg?label=Maven%20Central)](https://search.maven.org/search?q=g:%22io.github.lsd-consulting%22%20AND%20a:%22lsd-core%22)
@@ -29,7 +26,6 @@
 
 ### lsd-interceptors 
 [![CI](https://github.com/lsd-consulting/lsd-interceptors/actions/workflows/ci.yml/badge.svg)](https://github.com/lsd-consulting/lsd-interceptors/actions/workflows/ci.yml)
-[![Publish](https://github.com/lsd-consulting/lsd-interceptors/actions/workflows/publish.yml/badge.svg)](https://github.com/lsd-consulting/lsd-interceptors/actions/workflows/publish.yml)
 [![Nightly Build](https://github.com/lsd-consulting/lsd-interceptors/actions/workflows/nightly.yml/badge.svg)](https://github.com/lsd-consulting/lsd-interceptors/actions/workflows/nightly.yml)
 [![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-interceptors)](https://github.com/lsd-consulting/lsd-interceptors/releases)
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.lsd-consulting/lsd-interceptors.svg?label=Maven%20Central)](https://search.maven.org/search?q=g:%22io.github.lsd-consulting%22%20AND%20a:%22lsd-interceptors%22)
@@ -39,7 +35,6 @@
 ### lsd-distributed-interceptor
 
 [![CI](https://github.com/lsd-consulting/lsd-distributed-interceptors/actions/workflows/ci.yml/badge.svg)](https://github.com/lsd-consulting/lsd-distributed-interceptors/actions/workflows/ci.yml)
-[![Publish](https://github.com/lsd-consulting/lsd-distributed-interceptors/actions/workflows/publish.yml/badge.svg)](https://github.com/lsd-consulting/lsd-distributed-interceptors/actions/workflows/publish.yml)
 [![Nightly Build](https://github.com/lsd-consulting/lsd-distributed-interceptors/actions/workflows/nightly.yml/badge.svg)](https://github.com/lsd-consulting/lsd-distributed-interceptors/actions/workflows/nightly.yml)
 [![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-distributed-interceptors)](https://github.com/lsd-consulting/lsd-distributed-interceptors/releases)
 ![Maven Central](https://img.shields.io/maven-central/v/io.github.lsd-consulting/lsd-distributed-interceptor)
@@ -49,7 +44,6 @@
 
 ### lsd-distributed-generator
 [![CI](https://github.com/lsd-consulting/lsd-distributed-generator/actions/workflows/ci.yml/badge.svg)](https://github.com/lsd-consulting/lsd-distributed-generator/actions/workflows/ci.yml)
-[![Publish](https://github.com/lsd-consulting/lsd-distributed-generator/actions/workflows/publish.yml/badge.svg)](https://github.com/lsd-consulting/lsd-distributed-generator/actions/workflows/publish.yml)
 [![Nightly Build](https://github.com/lsd-consulting/lsd-distributed-generator/actions/workflows/nightly.yml/badge.svg)](https://github.com/lsd-consulting/lsd-distributed-generator/actions/workflows/nightly.yml)
 [![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-distributed-generator)](https://github.com/lsd-consulting/lsd-distributed-generator/releases)
 ![Maven Central](https://img.shields.io/maven-central/v/io.github.lsd-consulting/lsd-distributed-generator)
@@ -60,7 +54,6 @@
 ### lsd-distributed-mongodb-access
 
 [![CI](https://github.com/lsd-consulting/lsd-distributed-mongodb-access/actions/workflows/ci.yml/badge.svg)](https://github.com/lsd-consulting/lsd-distributed-mongodb-access/actions/workflows/ci.yml)
-[![Publish](https://github.com/lsd-consulting/lsd-distributed-mongodb-access/actions/workflows/publish.yml/badge.svg)](https://github.com/lsd-consulting/lsd-distributed-mongodb-access/actions/workflows/publish.yml)
 [![Nightly Build](https://github.com/lsd-consulting/lsd-distributed-mongodb-access/actions/workflows/nightly.yml/badge.svg)](https://github.com/lsd-consulting/lsd-distributed-mongodb-access/actions/workflows/nightly.yml)
 [![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-distributed-mongodb-access)](https://github.com/lsd-consulting/lsd-distributed-mongodb-access/releases)
 ![Maven Central](https://img.shields.io/maven-central/v/io.github.lsd-consulting/lsd-distributed-mongodb-access)
@@ -70,7 +63,6 @@
 
 ### lsd-distributed-data-access
 [![CI](https://github.com/lsd-consulting/lsd-distributed-data-access/actions/workflows/ci.yml/badge.svg)](https://github.com/lsd-consulting/lsd-distributed-data-access/actions/workflows/ci.yml)
-[![Publish](https://github.com/lsd-consulting/lsd-distributed-data-access/actions/workflows/publish.yml/badge.svg)](https://github.com/lsd-consulting/lsd-distributed-data-access/actions/workflows/publish.yml)
 [![Nightly Build](https://github.com/lsd-consulting/lsd-distributed-data-access/actions/workflows/nightly.yml/badge.svg)](https://github.com/lsd-consulting/lsd-distributed-data-access/actions/workflows/nightly.yml)
 [![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-distributed-data-access)](https://github.com/lsd-consulting/lsd-distributed-data-access/releases)
 ![Maven Central](https://img.shields.io/maven-central/v/io.github.lsd-consulting/lsd-distributed-data-access)
@@ -80,7 +72,6 @@
 
 ### lsd-formatting-library
 [![CI](https://github.com/lsd-consulting/lsd-formatting-library/actions/workflows/ci.yml/badge.svg)](https://github.com/lsd-consulting/lsd-formatting-library/actions/workflows/ci.yml)
-[![Publish](https://github.com/lsd-consulting/lsd-formatting-library/actions/workflows/publish.yml/badge.svg)](https://github.com/lsd-consulting/lsd-formatting-library/actions/workflows/publish.yml)
 [![Nightly Build](https://github.com/lsd-consulting/lsd-formatting-library/actions/workflows/nightly.yml/badge.svg)](https://github.com/lsd-consulting/lsd-formatting-library/actions/workflows/nightly.yml)
 [![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-formatting-library)](https://github.com/lsd-consulting/lsd-formatting-library/releases)
 ![Maven Central](https://img.shields.io/maven-central/v/io.github.lsd-consulting/lsd-formatting-library)
