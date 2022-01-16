@@ -85,6 +85,7 @@
 [![Nightly Build](https://github.com/lsd-consulting/lsd-formatting-library/actions/workflows/nightly.yml/badge.svg)](https://github.com/lsd-consulting/lsd-formatting-library/actions/workflows/nightly.yml)
 [![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-formatting-library)](https://github.com/lsd-consulting/lsd-formatting-library/releases)
 ![Maven Central](https://img.shields.io/maven-central/v/io.github.lsd-consulting/lsd-formatting-library)
+![Codecov](https://img.shields.io/codecov/c/github/lsd-consulting/lsd-formatting-library)
 
 
 Links to other dashboards:
