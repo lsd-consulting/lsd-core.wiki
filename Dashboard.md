@@ -24,7 +24,7 @@
 
 ***
 
-### [lsd-interceptors](https://github.com/lsd-consulting/lsd-interceptors) 
+### [lsd-interceptors](https://github.com/lsd-consulting/lsd-interceptors)
 [![CI](https://github.com/lsd-consulting/lsd-interceptors/actions/workflows/ci.yml/badge.svg)](https://github.com/lsd-consulting/lsd-interceptors/actions/workflows/ci.yml)
 [![Nightly Build](https://github.com/lsd-consulting/lsd-interceptors/actions/workflows/nightly.yml/badge.svg)](https://github.com/lsd-consulting/lsd-interceptors/actions/workflows/nightly.yml)
 [![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-interceptors)](https://github.com/lsd-consulting/lsd-interceptors/releases)
@@ -39,6 +39,16 @@
 [![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-distributed-interceptors)](https://github.com/lsd-consulting/lsd-distributed-interceptors/releases)
 ![Maven Central](https://img.shields.io/maven-central/v/io.github.lsd-consulting/lsd-distributed-interceptor)
 ![Codecov](https://img.shields.io/codecov/c/github/lsd-consulting/lsd-distributed-interceptors)
+
+***
+
+### [lsd-distributed-generator-ui](https://github.com/lsd-consulting/lsd-distributed-generator-ui)
+
+[![CI](https://github.com/lsd-consulting/lsd-distributed-generator-ui/actions/workflows/ci.yml/badge.svg)](https://github.com/lsd-consulting/lsd-distributed-generator-ui/actions/workflows/ci.yml)
+[![Nightly Build](https://github.com/lsd-consulting/lsd-distributed-generator-ui/actions/workflows/nightly.yml/badge.svg)](https://github.com/lsd-consulting/lsd-distributed-generator-ui/actions/workflows/nightly.yml)
+[![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-distributed-generator-ui)](https://github.com/lsd-consulting/lsd-distributed-generator-ui/releases)
+![Maven Central](https://img.shields.io/maven-central/v/io.github.lsd-consulting/lsd-distributed-generator-ui)
+![Codecov](https://img.shields.io/codecov/c/github/lsd-consulting/lsd-distributed-generator-ui)
 
 ***
 
