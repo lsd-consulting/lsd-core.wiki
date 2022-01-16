@@ -5,6 +5,7 @@
 [![Nightly Build](https://github.com/lsd-consulting/lsd-cucumber/actions/workflows/nightly.yml/badge.svg)](https://github.com/lsd-consulting/lsd-cucumber/actions/workflows/nightly.yml)
 [![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-cucumber)](https://github.com/lsd-consulting/lsd-cucumber/releases)
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.lsd-consulting/lsd-cucumber.svg?label=Maven%20Central)](https://search.maven.org/search?q=g:%22io.github.lsd-consulting%22%20AND%20a:%22lsd-cucumber%22)
+![Codecov](https://img.shields.io/codecov/c/github/lsd-consulting/lsd-cucumber)
 
 ***
 
@@ -13,6 +14,7 @@
 [![Nightly Build](https://github.com/lsd-consulting/lsd-junit5/actions/workflows/nightly.yml/badge.svg)](https://github.com/lsd-consulting/lsd-junit5/actions/workflows/nightly.yml)
 [![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-junit5)](https://github.com/lsd-consulting/lsd-junit5/releases)
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.lsd-consulting/lsd-junit5.svg?label=Maven%20Central)](https://search.maven.org/search?q=g:%22io.github.lsd-consulting%22%20AND%20a:%22lsd-junit5%22)
+![Codecov](https://img.shields.io/codecov/c/github/lsd-consulting/lsd-junit5)
 
 ***
 
@@ -21,6 +23,7 @@
 [![Nightly Build](https://github.com/lsd-consulting/lsd-core/actions/workflows/nightly.yml/badge.svg)](https://github.com/lsd-consulting/lsd-core/actions/workflows/nightly.yml)
 [![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-core)](https://github.com/lsd-consulting/lsd-core/releases)
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.lsd-consulting/lsd-core.svg?label=Maven%20Central)](https://search.maven.org/search?q=g:%22io.github.lsd-consulting%22%20AND%20a:%22lsd-core%22)
+![Codecov](https://img.shields.io/codecov/c/github/lsd-consulting/lsd-core)
 
 ***
 
@@ -29,6 +32,7 @@
 [![Nightly Build](https://github.com/lsd-consulting/lsd-interceptors/actions/workflows/nightly.yml/badge.svg)](https://github.com/lsd-consulting/lsd-interceptors/actions/workflows/nightly.yml)
 [![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-interceptors)](https://github.com/lsd-consulting/lsd-interceptors/releases)
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.lsd-consulting/lsd-interceptors.svg?label=Maven%20Central)](https://search.maven.org/search?q=g:%22io.github.lsd-consulting%22%20AND%20a:%22lsd-interceptors%22)
+![Codecov](https://img.shields.io/codecov/c/github/lsd-consulting/lsd-interceptors)
 
 ***
 
