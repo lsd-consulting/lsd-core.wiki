@@ -91,6 +91,89 @@
 ![Maven Central](https://img.shields.io/maven-central/v/io.github.lsd-consulting/lsd-formatting-library)
 ![Codecov](https://img.shields.io/codecov/c/github/lsd-consulting/lsd-formatting-library)
 
+***
+
+### [lsd-distributed-connector](https://github.com/lsd-consulting/lsd-distributed-connector)
+[![CI](https://github.com/lsd-consulting/lsd-distributed-connector/actions/workflows/ci.yml/badge.svg)](https://github.com/lsd-consulting/lsd-distributed-connector/actions/workflows/ci.yml)
+[![Nightly Build](https://github.com/lsd-consulting/lsd-distributed-connector/actions/workflows/nightly.yml/badge.svg)](https://github.com/lsd-consulting/lsd-distributed-connector/actions/workflows/nightly.yml)
+[![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-distributed-connector)](https://github.com/lsd-consulting/lsd-distributed-connector/releases)
+![Maven Central](https://img.shields.io/maven-central/v/io.github.lsd-consulting/lsd-distributed-connector)
+![Codecov](https://img.shields.io/codecov/c/github/lsd-consulting/lsd-distributed-connector)
+
+***
+
+### [lsd-distributed-firestore-connector](https://github.com/lsd-consulting/lsd-distributed-firestore-connector)
+[![CI](https://github.com/lsd-consulting/lsd-distributed-firestore-connector/actions/workflows/ci.yml/badge.svg)](https://github.com/lsd-consulting/lsd-distributed-firestore-connector/actions/workflows/ci.yml)
+[![Nightly Build](https://github.com/lsd-consulting/lsd-distributed-firestore-connector/actions/workflows/nightly.yml/badge.svg)](https://github.com/lsd-consulting/lsd-distributed-firestore-connector/actions/workflows/nightly.yml)
+[![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-distributed-firestore-connector)](https://github.com/lsd-consulting/lsd-distributed-firestore-connector/releases)
+![Maven Central](https://img.shields.io/maven-central/v/io.github.lsd-consulting/lsd-distributed-firestore-connector)
+![Codecov](https://img.shields.io/codecov/c/github/lsd-consulting/lsd-distributed-firestore-connector)
+
+***
+
+### [lsd-distributed-http-connector](https://github.com/lsd-consulting/lsd-distributed-http-connector)
+[![CI](https://github.com/lsd-consulting/lsd-distributed-http-connector/actions/workflows/ci.yml/badge.svg)](https://github.com/lsd-consulting/lsd-distributed-http-connector/actions/workflows/ci.yml)
+[![Nightly Build](https://github.com/lsd-consulting/lsd-distributed-http-connector/actions/workflows/nightly.yml/badge.svg)](https://github.com/lsd-consulting/lsd-distributed-http-connector/actions/workflows/nightly.yml)
+[![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-distributed-http-connector)](https://github.com/lsd-consulting/lsd-distributed-http-connector/releases)
+![Maven Central](https://img.shields.io/maven-central/v/io.github.lsd-consulting/lsd-distributed-http-connector)
+![Codecov](https://img.shields.io/codecov/c/github/lsd-consulting/lsd-distributed-http-connector)
+
+***
+
+### [lsd-distributed-mongodb-connector](https://github.com/lsd-consulting/lsd-distributed-mongodb-connector)
+[![CI](https://github.com/lsd-consulting/lsd-distributed-mongodb-connector/actions/workflows/ci.yml/badge.svg)](https://github.com/lsd-consulting/lsd-distributed-mongodb-connector/actions/workflows/ci.yml)
+[![Nightly Build](https://github.com/lsd-consulting/lsd-distributed-mongodb-connector/actions/workflows/nightly.yml/badge.svg)](https://github.com/lsd-consulting/lsd-distributed-mongodb-connector/actions/workflows/nightly.yml)
+[![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-distributed-mongodb-connector)](https://github.com/lsd-consulting/lsd-distributed-mongodb-connector/releases)
+![Maven Central](https://img.shields.io/maven-central/v/io.github.lsd-consulting/lsd-distributed-mongodb-connector)
+![Codecov](https://img.shields.io/codecov/c/github/lsd-consulting/lsd-distributed-mongodb-connector)
+
+***
+
+### [lsd-distributed-postgres-connector](https://github.com/lsd-consulting/lsd-distributed-postgres-connector)
+[![CI](https://github.com/lsd-consulting/lsd-distributed-postgres-connector/actions/workflows/ci.yml/badge.svg)](https://github.com/lsd-consulting/lsd-distributed-postgres-connector/actions/workflows/ci.yml)
+[![Nightly Build](https://github.com/lsd-consulting/lsd-distributed-postgres-connector/actions/workflows/nightly.yml/badge.svg)](https://github.com/lsd-consulting/lsd-distributed-postgres-connector/actions/workflows/nightly.yml)
+[![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-distributed-postgres-connector)](https://github.com/lsd-consulting/lsd-distributed-postgres-connector/releases)
+![Maven Central](https://img.shields.io/maven-central/v/io.github.lsd-consulting/lsd-distributed-postgres-connector)
+![Codecov](https://img.shields.io/codecov/c/github/lsd-consulting/lsd-distributed-postgres-connector)
+
+***
+
+### [lsd-interceptors-http4k](https://github.com/lsd-consulting/lsd-interceptors-http4k)
+[![CI](https://github.com/lsd-consulting/lsd-interceptors-http4k/actions/workflows/ci.yml/badge.svg)](https://github.com/lsd-consulting/lsd-interceptors-http4k/actions/workflows/ci.yml)
+[![Nightly Build](https://github.com/lsd-consulting/lsd-interceptors-http4k/actions/workflows/nightly.yml/badge.svg)](https://github.com/lsd-consulting/lsd-interceptors-http4k/actions/workflows/nightly.yml)
+[![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-interceptors-http4k)](https://github.com/lsd-consulting/lsd-interceptors-http4k/releases)
+![Maven Central](https://img.shields.io/maven-central/v/io.github.lsd-consulting/lsd-interceptors-http4k)
+![Codecov](https://img.shields.io/codecov/c/github/lsd-consulting/lsd-interceptors-http4k)
+
+***
+
+### [lsd-kotlin-conventions](https://github.com/lsd-consulting/lsd-kotlin-conventions)
+[![CI](https://github.com/lsd-consulting/lsd-kotlin-conventions/actions/workflows/ci.yml/badge.svg)](https://github.com/lsd-consulting/lsd-kotlin-conventions/actions/workflows/ci.yml)
+[![Nightly Build](https://github.com/lsd-consulting/lsd-kotlin-conventions/actions/workflows/nightly.yml/badge.svg)](https://github.com/lsd-consulting/lsd-kotlin-conventions/actions/workflows/nightly.yml)
+[![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-kotlin-conventions)](https://github.com/lsd-consulting/lsd-kotlin-conventions/releases)
+![Codecov](https://img.shields.io/codecov/c/github/lsd-consulting/lsd-kotlin-conventions)
+
+***
+
+### [lsd-kotlin-cucumber-example](https://github.com/lsd-consulting/lsd-kotlin-cucumber-example)
+[![CI](https://github.com/lsd-consulting/lsd-kotlin-cucumber-example/actions/workflows/ci.yml/badge.svg)](https://github.com/lsd-consulting/lsd-kotlin-cucumber-example/actions/workflows/ci.yml)
+[![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-kotlin-cucumber-example)](https://github.com/lsd-consulting/lsd-kotlin-cucumber-example/releases)
+
+***
+
+### [lsd-logging-library](https://github.com/lsd-consulting/lsd-logging-library)
+[![CI](https://github.com/lsd-consulting/lsd-logging-library/actions/workflows/ci.yml/badge.svg)](https://github.com/lsd-consulting/lsd-logging-library/actions/workflows/ci.yml)
+[![Nightly Build](https://github.com/lsd-consulting/lsd-logging-library/actions/workflows/nightly.yml/badge.svg)](https://github.com/lsd-consulting/lsd-logging-library/actions/workflows/nightly.yml)
+[![GitHub release](https://img.shields.io/github/release/lsd-consulting/lsd-logging-library)](https://github.com/lsd-consulting/lsd-logging-library/releases)
+![Maven Central](https://img.shields.io/maven-central/v/io.github.lsd-consulting/lsd-logging-library)
+![Codecov](https://img.shields.io/codecov/c/github/lsd-consulting/lsd-logging-library)
+
+***
+
+### [shared-workflows](https://github.com/lsd-consulting/shared-workflows)
+[![CI](https://github.com/lsd-consulting/shared-workflows/actions/workflows/ci.yml/badge.svg)](https://github.com/lsd-consulting/shared-workflows/actions/workflows/ci.yml)
+[![GitHub release](https://img.shields.io/github/release/lsd-consulting/shared-workflows)](https://github.com/lsd-consulting/shared-workflows/releases)
+
 
 Links to other dashboards:
 * [CodeCov](https://app.codecov.io/gh/lsd-consulting)
